@@ -1,0 +1,1266 @@
+{
+  "version": "1.0.0",
+  "count": 180,
+  "skills": [
+    {
+      "slug": "xingxu-ziwei-grid",
+      "title": "星序紫微斗数十二宫排盘读图",
+      "group": "紫微玩法",
+      "path": "skills/xingxu-ziwei-grid/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-ziwei-life-body",
+      "title": "星序紫微命宫与身宫辨读",
+      "group": "紫微玩法",
+      "path": "skills/xingxu-ziwei-life-body/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-ziwei-main-stars",
+      "title": "星序紫微十四主星完整索引",
+      "group": "紫微玩法",
+      "path": "skills/xingxu-ziwei-main-stars/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-ziwei-support-stars",
+      "title": "星序辅星杂曜与主星分层阅读",
+      "group": "紫微玩法",
+      "path": "skills/xingxu-ziwei-support-stars/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-ziwei-empty-palace",
+      "title": "星序紫微空宫与借对宫读法",
+      "group": "紫微玩法",
+      "path": "skills/xingxu-ziwei-empty-palace/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-ziwei-three-directions",
+      "title": "星序三方四正概念与盘图标注",
+      "group": "紫微玩法",
+      "path": "skills/xingxu-ziwei-three-directions/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-ziwei-partner-palace",
+      "title": "星序紫微夫妻宫与关系提问",
+      "group": "紫微玩法",
+      "path": "skills/xingxu-ziwei-partner-palace/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-ziwei-mobility-palace",
+      "title": "星序紫微迁移宫与环境选择",
+      "group": "紫微玩法",
+      "path": "skills/xingxu-ziwei-mobility-palace/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-ziwei-home-palace",
+      "title": "星序紫微田宅宫与居住需要",
+      "group": "紫微玩法",
+      "path": "skills/xingxu-ziwei-home-palace/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-ziwei-inner-palace",
+      "title": "星序紫微福德宫与休息偏好",
+      "group": "紫微玩法",
+      "path": "skills/xingxu-ziwei-inner-palace/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-ziwei-social-palaces",
+      "title": "星序紫微六亲与交友宫位阅读",
+      "group": "紫微玩法",
+      "path": "skills/xingxu-ziwei-social-palaces/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-ziwei-health-palace",
+      "title": "星序疾厄宫术语与健康边界",
+      "group": "紫微玩法",
+      "path": "skills/xingxu-ziwei-health-palace/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-bazi-day-master",
+      "title": "星序八字日主与日柱辨读",
+      "group": "八字玩法",
+      "path": "skills/xingxu-bazi-day-master/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-bazi-ten-gods",
+      "title": "星序八字十神关系表阅读",
+      "group": "八字玩法",
+      "path": "skills/xingxu-bazi-ten-gods/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-bazi-hidden-stems",
+      "title": "星序地支藏干与表层干支",
+      "group": "八字玩法",
+      "path": "skills/xingxu-bazi-hidden-stems/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-bazi-element-counts",
+      "title": "星序八字五行数量与缺项检查",
+      "group": "八字玩法",
+      "path": "skills/xingxu-bazi-element-counts/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-bazi-strength-limits",
+      "title": "星序八字旺衰喜用神辨析",
+      "group": "八字玩法",
+      "path": "skills/xingxu-bazi-strength-limits/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-bazi-stem-branch",
+      "title": "星序天干地支与四柱坐标",
+      "group": "八字玩法",
+      "path": "skills/xingxu-bazi-stem-branch/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-bazi-combination-terms",
+      "title": "星序八字合冲刑害术语阅读",
+      "group": "八字玩法",
+      "path": "skills/xingxu-bazi-combination-terms/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-bazi-luck-start",
+      "title": "星序八字起运年龄与顺逆",
+      "group": "八字玩法",
+      "path": "skills/xingxu-bazi-luck-start/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-bazi-luck-boundary",
+      "title": "星序八字交运年与十年时间轴",
+      "group": "八字玩法",
+      "path": "skills/xingxu-bazi-luck-boundary/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-bazi-zodiac-nayin",
+      "title": "星序生肖纳音与八字区别",
+      "group": "八字玩法",
+      "path": "skills/xingxu-bazi-zodiac-nayin/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-chart-type-selector",
+      "title": "星序命盘类型选择与读图导航",
+      "group": "命盘玩法",
+      "path": "skills/xingxu-chart-type-selector/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-chart-layer-compare",
+      "title": "星序本命流年大运三层盘对照",
+      "group": "命盘玩法",
+      "path": "skills/xingxu-chart-layer-compare/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-chart-integrity",
+      "title": "星序紫微命盘完整性核对",
+      "group": "命盘玩法",
+      "path": "skills/xingxu-chart-integrity/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-chart-version-change",
+      "title": "星序改出生资料后的命盘版本对照",
+      "group": "命盘玩法",
+      "path": "skills/xingxu-chart-version-change/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-chart-term-to-question",
+      "title": "星序命盘术语转有效问询",
+      "group": "命盘玩法",
+      "path": "skills/xingxu-chart-term-to-question/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-chart-cross-source",
+      "title": "星序与其他排盘结果差异核对",
+      "group": "命盘玩法",
+      "path": "skills/xingxu-chart-cross-source/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-pair-four-pillars",
+      "title": "星序八字合盘双人四柱对读",
+      "group": "合盘玩法",
+      "path": "skills/xingxu-pair-four-pillars/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-pair-five-elements",
+      "title": "星序合盘五行对照与互补误区",
+      "group": "合盘玩法",
+      "path": "skills/xingxu-pair-five-elements/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-pair-type-switch",
+      "title": "星序亲情恋爱合作朋友合盘玩法",
+      "group": "合盘玩法",
+      "path": "skills/xingxu-pair-type-switch/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-pair-one-unknown",
+      "title": "星序一方时辰不详的合盘",
+      "group": "合盘玩法",
+      "path": "skills/xingxu-pair-one-unknown/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-pair-bazi-vs-astrology",
+      "title": "星序八字合盘与星座合盘辨析",
+      "group": "合盘玩法",
+      "path": "skills/xingxu-pair-bazi-vs-astrology/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-pair-no-fate-score",
+      "title": "星序合婚配对分数与现实条件",
+      "group": "合盘玩法",
+      "path": "skills/xingxu-pair-no-fate-score/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-flight-method-selector",
+      "title": "星序飞星玩法与玄空飞星辨析",
+      "group": "四化飞星",
+      "path": "skills/xingxu-flight-method-selector/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-flight-route-reader",
+      "title": "星序宫干四化飞星路径读图",
+      "group": "四化飞星",
+      "path": "skills/xingxu-flight-route-reader/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-four-transformation-types",
+      "title": "星序化禄化权化科化忌辨读",
+      "group": "四化飞星",
+      "path": "skills/xingxu-four-transformation-types/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-self-transformation",
+      "title": "星序自化与飞入飞出核对",
+      "group": "四化飞星",
+      "path": "skills/xingxu-self-transformation/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-flight-layer-comparison",
+      "title": "星序本命大运流年飞星对照",
+      "group": "四化飞星",
+      "path": "skills/xingxu-flight-layer-comparison/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-flight-path-question",
+      "title": "星序四化路径追问与现实核对",
+      "group": "四化飞星",
+      "path": "skills/xingxu-flight-path-question/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-twelve-signs",
+      "title": "星序十二星座本命位置索引",
+      "group": "星座玩法",
+      "path": "skills/xingxu-twelve-signs/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-zodiac-boundary",
+      "title": "星序星座交界日期与候选位置",
+      "group": "星座玩法",
+      "path": "skills/xingxu-zodiac-boundary/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-planet-longitude",
+      "title": "星序本命天体黄经与度数读图",
+      "group": "星座玩法",
+      "path": "skills/xingxu-planet-longitude/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-aspect-angle-orb",
+      "title": "星序相位角度与容许度核对",
+      "group": "星座玩法",
+      "path": "skills/xingxu-aspect-angle-orb/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-partial-planets",
+      "title": "星序未知时辰的天体候选星座",
+      "group": "星座玩法",
+      "path": "skills/xingxu-partial-planets/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-ascendant-transit-gap",
+      "title": "星序上升宫位与行运能力说明",
+      "group": "星座玩法",
+      "path": "skills/xingxu-ascendant-transit-gap/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-fortune-five-dimensions",
+      "title": "星序五维运势分数与计算口径",
+      "group": "运势玩法",
+      "path": "skills/xingxu-fortune-five-dimensions/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-fortune-vs-natal",
+      "title": "星序本命特征与每日运势区分",
+      "group": "运势玩法",
+      "path": "skills/xingxu-fortune-vs-natal/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-annual-stem-boundary",
+      "title": "星序流年干支与年份分界",
+      "group": "运势玩法",
+      "path": "skills/xingxu-annual-stem-boundary/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-fortune-time-scales",
+      "title": "星序年运月运周运日运区别",
+      "group": "运势玩法",
+      "path": "skills/xingxu-fortune-time-scales/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-lucky-items",
+      "title": "星序幸运色数字与开运说法核对",
+      "group": "运势玩法",
+      "path": "skills/xingxu-lucky-items/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-fortune-action-month",
+      "title": "星序三十天行动页玩法",
+      "group": "运势玩法",
+      "path": "skills/xingxu-fortune-action-month/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-palm-life-line",
+      "title": "星序生命线俗称与掌纹观察",
+      "group": "手相玩法",
+      "path": "skills/xingxu-palm-life-line/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-palm-horizontal-lines",
+      "title": "星序智慧线感情线与横纹对照",
+      "group": "手相玩法",
+      "path": "skills/xingxu-palm-horizontal-lines/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-palm-vertical-lines",
+      "title": "星序事业线财运线等纵纹术语",
+      "group": "手相玩法",
+      "path": "skills/xingxu-palm-vertical-lines/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-palm-photo-protocol",
+      "title": "星序左右手与掌纹拍摄核对",
+      "group": "手相玩法",
+      "path": "skills/xingxu-palm-photo-protocol/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-face-proportion-terms",
+      "title": "星序三庭五眼与照片比例术语",
+      "group": "面相玩法",
+      "path": "skills/xingxu-face-proportion-terms/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-face-feature-style",
+      "title": "星序眉眼鼻唇轮廓与风格",
+      "group": "面相玩法",
+      "path": "skills/xingxu-face-feature-style/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-face-light-angle",
+      "title": "星序面部光线角度与镜头差异",
+      "group": "面相玩法",
+      "path": "skills/xingxu-face-light-angle/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-face-reading-boundary",
+      "title": "星序面相富贵桃花等术语问答",
+      "group": "面相玩法",
+      "path": "skills/xingxu-face-reading-boundary/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-qin-dialogue",
+      "title": "星序秦始皇嬴政对话与问策",
+      "group": "人物对话",
+      "path": "skills/xingxu-qin-dialogue/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-guanyu-dialogue",
+      "title": "星序关二爷财神对话与财路问询",
+      "group": "人物对话",
+      "path": "skills/xingxu-guanyu-dialogue/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-xuanyao-dialogue",
+      "title": "星序玄曜全知人生对话",
+      "group": "人物对话",
+      "path": "skills/xingxu-xuanyao-dialogue/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-daji-dialogue",
+      "title": "星序苏妲己九尾狐情感对话",
+      "group": "人物对话",
+      "path": "skills/xingxu-daji-dialogue/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-taoyao-dialogue",
+      "title": "星序桃夭桃花与吸引力对话",
+      "group": "人物对话",
+      "path": "skills/xingxu-taoyao-dialogue/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-reunion-dialogue",
+      "title": "星序重逢报告与旧爱问答准备",
+      "group": "人物对话",
+      "path": "skills/xingxu-reunion-dialogue/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-synastry-dialogue",
+      "title": "星序合盘报告的双人观点问答",
+      "group": "人物对话",
+      "path": "skills/xingxu-synastry-dialogue/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-zhougong-dialogue",
+      "title": "星序周公解梦人物问答",
+      "group": "人物对话",
+      "path": "skills/xingxu-zhougong-dialogue/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-answerbook-dialogue",
+      "title": "星序答案之书翻书结果问答",
+      "group": "人物对话",
+      "path": "skills/xingxu-answerbook-dialogue/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-palm-master-dialogue",
+      "title": "星序手相大师看图对话",
+      "group": "人物对话",
+      "path": "skills/xingxu-palm-master-dialogue/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-face-master-dialogue",
+      "title": "星序面相大师风格对话",
+      "group": "人物对话",
+      "path": "skills/xingxu-face-master-dialogue/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-wealth-forecast",
+      "title": "星序财富预测与收入条件问询",
+      "group": "预测问题",
+      "path": "skills/xingxu-wealth-forecast/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-wealth-year-outlook",
+      "title": "星序年度财运预测与资源安排",
+      "group": "预测问题",
+      "path": "skills/xingxu-wealth-year-outlook/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-windfall-luck",
+      "title": "星序偏财横财预测与风险辨析",
+      "group": "预测问题",
+      "path": "skills/xingxu-windfall-luck/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-career-future-outlook",
+      "title": "星序事业前景预测与机会验证",
+      "group": "预测问题",
+      "path": "skills/xingxu-career-future-outlook/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-reunion-forecast",
+      "title": "星序复合预测与可能条件分析",
+      "group": "预测问题",
+      "path": "skills/xingxu-reunion-forecast/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-reunion-timing",
+      "title": "星序何时复合与沟通时机",
+      "group": "预测问题",
+      "path": "skills/xingxu-reunion-timing/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-true-love-profile",
+      "title": "星序正缘预测与择偶需求",
+      "group": "预测问题",
+      "path": "skills/xingxu-true-love-profile/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-single-timeline",
+      "title": "星序脱单时间预测与社交计划",
+      "group": "预测问题",
+      "path": "skills/xingxu-single-timeline/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-relationship-scenarios",
+      "title": "星序感情结局预测与多情境整理",
+      "group": "预测问题",
+      "path": "skills/xingxu-relationship-scenarios/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-choose-reading",
+      "title": "星序功能与角色选择",
+      "group": "入门与资料",
+      "path": "skills/xingxu-choose-reading/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-first-reading",
+      "title": "星序第一次命盘解读准备",
+      "group": "入门与资料",
+      "path": "skills/xingxu-first-reading/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-unknown-birth-time",
+      "title": "星序出生时辰不详处理",
+      "group": "入门与资料",
+      "path": "skills/xingxu-unknown-birth-time/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-birth-timezone",
+      "title": "星序海外出生与时区核对",
+      "group": "入门与资料",
+      "path": "skills/xingxu-birth-timezone/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-birth-calendar",
+      "title": "星序农历生日转录核对",
+      "group": "入门与资料",
+      "path": "skills/xingxu-birth-calendar/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-partner-permission",
+      "title": "星序双人生辰授权准备",
+      "group": "入门与资料",
+      "path": "skills/xingxu-partner-permission/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-membership-choice",
+      "title": "星序月卡与单次报告选择",
+      "group": "入门与资料",
+      "path": "skills/xingxu-membership-choice/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-focused-question",
+      "title": "星序问题聚焦与隐私精简",
+      "group": "入门与资料",
+      "path": "skills/xingxu-focused-question/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-ziwei-reading",
+      "title": "星序紫微斗数入门解读",
+      "group": "紫微八字与三盘",
+      "path": "skills/xingxu-ziwei-reading/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-ziwei-career-palace",
+      "title": "星序事业宫与职业问题梳理",
+      "group": "紫微八字与三盘",
+      "path": "skills/xingxu-ziwei-career-palace/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-ziwei-resource-palace",
+      "title": "星序财帛线索与资源盘点",
+      "group": "紫微八字与三盘",
+      "path": "skills/xingxu-ziwei-resource-palace/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-ziwei-year-theme",
+      "title": "星序紫微年度主题整理",
+      "group": "紫微八字与三盘",
+      "path": "skills/xingxu-ziwei-year-theme/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-bazi-pillars",
+      "title": "星序八字四柱依据阅读",
+      "group": "紫微八字与三盘",
+      "path": "skills/xingxu-bazi-pillars/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-bazi-stage-review",
+      "title": "星序人生阶段与经历核对",
+      "group": "紫微八字与三盘",
+      "path": "skills/xingxu-bazi-stage-review/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-three-chart-map",
+      "title": "星序八字紫微星座三盘对照",
+      "group": "紫微八字与三盘",
+      "path": "skills/xingxu-three-chart-map/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-strengths-tradeoffs",
+      "title": "星序长处与代价自省",
+      "group": "紫微八字与三盘",
+      "path": "skills/xingxu-strengths-tradeoffs/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-past-year-audit",
+      "title": "星序往年解读偏差复核",
+      "group": "紫微八字与三盘",
+      "path": "skills/xingxu-past-year-audit/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-life-priority",
+      "title": "星序人生主题与近期优先级",
+      "group": "紫微八字与三盘",
+      "path": "skills/xingxu-life-priority/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-natal-chart",
+      "title": "星序出生星图阅读",
+      "group": "星座与出生星图",
+      "path": "skills/xingxu-natal-chart/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-sun-sign-context",
+      "title": "星序太阳星座与自我表达",
+      "group": "星座与出生星图",
+      "path": "skills/xingxu-sun-sign-context/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-moon-reflection",
+      "title": "星序月亮线索与安心条件",
+      "group": "星座与出生星图",
+      "path": "skills/xingxu-moon-reflection/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-mercury-communication",
+      "title": "星序水星线索与沟通习惯",
+      "group": "星座与出生星图",
+      "path": "skills/xingxu-mercury-communication/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-venus-values",
+      "title": "星序金星线索与关系价值",
+      "group": "星座与出生星图",
+      "path": "skills/xingxu-venus-values/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-mars-action",
+      "title": "星序火星线索与行动摩擦",
+      "group": "星座与出生星图",
+      "path": "skills/xingxu-mars-action/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-aspect-tensions",
+      "title": "星序本命相位矛盾整理",
+      "group": "星座与出生星图",
+      "path": "skills/xingxu-aspect-tensions/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-sign-stereotypes",
+      "title": "星序十二星座标签去刻板化",
+      "group": "星座与出生星图",
+      "path": "skills/xingxu-sign-stereotypes/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-daily-overview",
+      "title": "星序今日运势与行动摘要",
+      "group": "每日运势",
+      "path": "skills/xingxu-daily-overview/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-daily-love",
+      "title": "星序今日爱情运势与沟通准备",
+      "group": "每日运势",
+      "path": "skills/xingxu-daily-love/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-daily-wealth",
+      "title": "星序今日财运与花费自查",
+      "group": "每日运势",
+      "path": "skills/xingxu-daily-wealth/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-daily-career",
+      "title": "星序今日事业运与工作排程",
+      "group": "每日运势",
+      "path": "skills/xingxu-daily-career/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-daily-study",
+      "title": "星序今日学习运与复习安排",
+      "group": "每日运势",
+      "path": "skills/xingxu-daily-study/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-daily-social",
+      "title": "星序今日人际运与边界提醒",
+      "group": "每日运势",
+      "path": "skills/xingxu-daily-social/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-daily-partial-data",
+      "title": "星序时辰不详的每日简报解读",
+      "group": "每日运势",
+      "path": "skills/xingxu-daily-partial-data/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-daily-journal",
+      "title": "星序七日运势与实际行动复盘",
+      "group": "每日运势",
+      "path": "skills/xingxu-daily-journal/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-single-needs",
+      "title": "星序单身恋爱需求梳理",
+      "group": "恋爱与复合",
+      "path": "skills/xingxu-single-needs/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-attraction-expression",
+      "title": "星序桃花吸引力与真实自我介绍",
+      "group": "恋爱与复合",
+      "path": "skills/xingxu-attraction-expression/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-crush-evidence",
+      "title": "星序暧昧信号与事实区分",
+      "group": "恋爱与复合",
+      "path": "skills/xingxu-crush-evidence/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-dating-pace",
+      "title": "星序关系推进与节奏协商",
+      "group": "恋爱与复合",
+      "path": "skills/xingxu-dating-pace/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-relationship-label",
+      "title": "星序关系确认对话准备",
+      "group": "恋爱与复合",
+      "path": "skills/xingxu-relationship-label/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-long-distance-checkin",
+      "title": "星序异地恋沟通安排",
+      "group": "恋爱与复合",
+      "path": "skills/xingxu-long-distance-checkin/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-conflict-repair",
+      "title": "星序恋爱争执复盘",
+      "group": "恋爱与复合",
+      "path": "skills/xingxu-conflict-repair/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-relationship-boundary",
+      "title": "星序恋爱边界与拒绝表达",
+      "group": "恋爱与复合",
+      "path": "skills/xingxu-relationship-boundary/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-shared-expectations",
+      "title": "星序长期关系期待盘点",
+      "group": "恋爱与复合",
+      "path": "skills/xingxu-shared-expectations/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-reunion-readiness",
+      "title": "星序复合条件与准备度",
+      "group": "恋爱与复合",
+      "path": "skills/xingxu-reunion-readiness/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-breakup-timeline",
+      "title": "星序分手原因与时间线整理",
+      "group": "恋爱与复合",
+      "path": "skills/xingxu-breakup-timeline/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-no-contact-boundary",
+      "title": "星序断联与不打扰计划",
+      "group": "恋爱与复合",
+      "path": "skills/xingxu-no-contact-boundary/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-apology-draft",
+      "title": "星序关系修复道歉草稿",
+      "group": "恋爱与复合",
+      "path": "skills/xingxu-apology-draft/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-reunion-invitation",
+      "title": "星序自愿重谈邀请",
+      "group": "恋爱与复合",
+      "path": "skills/xingxu-reunion-invitation/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-repair-conversation",
+      "title": "星序复合谈话议程",
+      "group": "恋爱与复合",
+      "path": "skills/xingxu-repair-conversation/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-trust-rebuild",
+      "title": "星序信任重建与行动记录",
+      "group": "恋爱与复合",
+      "path": "skills/xingxu-trust-rebuild/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-reunion-trial",
+      "title": "星序复合后试行约定",
+      "group": "恋爱与复合",
+      "path": "skills/xingxu-reunion-trial/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-letting-go",
+      "title": "星序旧爱放下与告别整理",
+      "group": "恋爱与复合",
+      "path": "skills/xingxu-letting-go/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-couple-synastry",
+      "title": "星序恋爱合盘与相处差异",
+      "group": "合盘与相处",
+      "path": "skills/xingxu-couple-synastry/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-family-dialogue",
+      "title": "星序成年家庭成员合盘沟通",
+      "group": "合盘与相处",
+      "path": "skills/xingxu-family-dialogue/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-friendship-synastry",
+      "title": "星序朋友合盘与友情期待",
+      "group": "合盘与相处",
+      "path": "skills/xingxu-friendship-synastry/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-roommate-routines",
+      "title": "星序室友相处与生活约定",
+      "group": "合盘与相处",
+      "path": "skills/xingxu-roommate-routines/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-team-collaboration",
+      "title": "星序同事合作沟通合盘",
+      "group": "合盘与相处",
+      "path": "skills/xingxu-team-collaboration/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-founder-working-style",
+      "title": "星序合伙人工作方式对照",
+      "group": "合盘与相处",
+      "path": "skills/xingxu-founder-working-style/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-marriage-values",
+      "title": "星序婚前相处议题整理",
+      "group": "合盘与相处",
+      "path": "skills/xingxu-marriage-values/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-travel-companions",
+      "title": "星序旅行搭子相处准备",
+      "group": "合盘与相处",
+      "path": "skills/xingxu-travel-companions/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-family-responsibilities",
+      "title": "星序家庭分工与支持协商",
+      "group": "合盘与相处",
+      "path": "skills/xingxu-family-responsibilities/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-pair-conflict-loop",
+      "title": "星序双人冲突循环复盘",
+      "group": "合盘与相处",
+      "path": "skills/xingxu-pair-conflict-loop/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-career-change",
+      "title": "星序转行与职业选择准备",
+      "group": "事业与生意",
+      "path": "skills/xingxu-career-change/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-interview-story",
+      "title": "星序事业报告转面试素材",
+      "group": "事业与生意",
+      "path": "skills/xingxu-interview-story/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-manager-feedback",
+      "title": "星序职场沟通与反馈准备",
+      "group": "事业与生意",
+      "path": "skills/xingxu-manager-feedback/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-promotion-evidence",
+      "title": "星序晋升目标与成果盘点",
+      "group": "事业与生意",
+      "path": "skills/xingxu-promotion-evidence/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-side-business",
+      "title": "星序主业副业取舍",
+      "group": "事业与生意",
+      "path": "skills/xingxu-side-business/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-customer-fit",
+      "title": "星序客户选择与合作边界",
+      "group": "事业与生意",
+      "path": "skills/xingxu-customer-fit/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-pricing-clarity",
+      "title": "星序定价与价值说明准备",
+      "group": "事业与生意",
+      "path": "skills/xingxu-pricing-clarity/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-delivery-boundary",
+      "title": "星序项目交付与范围管理",
+      "group": "事业与生意",
+      "path": "skills/xingxu-delivery-boundary/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-payment-followup",
+      "title": "星序回款沟通与证据整理",
+      "group": "事业与生意",
+      "path": "skills/xingxu-payment-followup/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-business-partner-money",
+      "title": "星序合伙资金与责任提问",
+      "group": "事业与生意",
+      "path": "skills/xingxu-business-partner-money/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-cashflow-awareness",
+      "title": "星序经营现金流问题盘点",
+      "group": "事业与生意",
+      "path": "skills/xingxu-cashflow-awareness/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-workload-focus",
+      "title": "星序事业精力与机会取舍",
+      "group": "事业与生意",
+      "path": "skills/xingxu-workload-focus/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-dream-record",
+      "title": "星序周公梦境记录与提问",
+      "group": "梦境与自省",
+      "path": "skills/xingxu-dream-record/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-dream-symbols",
+      "title": "星序梦境意象与个人联想",
+      "group": "梦境与自省",
+      "path": "skills/xingxu-dream-symbols/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-recurring-dream",
+      "title": "星序重复梦境主题整理",
+      "group": "梦境与自省",
+      "path": "skills/xingxu-recurring-dream/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-ex-partner-dream",
+      "title": "星序梦见旧爱与现实边界",
+      "group": "梦境与自省",
+      "path": "skills/xingxu-ex-partner-dream/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-work-dream",
+      "title": "星序工作与考试梦境反思",
+      "group": "梦境与自省",
+      "path": "skills/xingxu-work-dream/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-dream-feelings",
+      "title": "星序梦后情绪与当下整理",
+      "group": "梦境与自省",
+      "path": "skills/xingxu-dream-feelings/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-dream-creative-journal",
+      "title": "星序梦境灵感与原创记录",
+      "group": "梦境与自省",
+      "path": "skills/xingxu-dream-creative-journal/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-dream-interpretation-review",
+      "title": "星序梦境解读回看与纠偏",
+      "group": "梦境与自省",
+      "path": "skills/xingxu-dream-interpretation-review/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-answerbook-question",
+      "title": "星序答案之书单问题设计",
+      "group": "答案之书",
+      "path": "skills/xingxu-answerbook-question/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-answerbook-two-options",
+      "title": "星序答案之书两难选择启发",
+      "group": "答案之书",
+      "path": "skills/xingxu-answerbook-two-options/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-answerbook-waiting",
+      "title": "星序等待结果时的自省问题",
+      "group": "答案之书",
+      "path": "skills/xingxu-answerbook-waiting/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-answerbook-today",
+      "title": "星序答案之书今日小行动",
+      "group": "答案之书",
+      "path": "skills/xingxu-answerbook-today/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-answerbook-creativity",
+      "title": "星序答案之书创意解卡",
+      "group": "答案之书",
+      "path": "skills/xingxu-answerbook-creativity/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-answerbook-values",
+      "title": "星序答案之书价值取舍自省",
+      "group": "答案之书",
+      "path": "skills/xingxu-answerbook-values/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-answerbook-interpret",
+      "title": "星序答案之书多角度解读",
+      "group": "答案之书",
+      "path": "skills/xingxu-answerbook-interpret/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-answerbook-stop-loop",
+      "title": "星序反复占问与使用边界",
+      "group": "答案之书",
+      "path": "skills/xingxu-answerbook-stop-loop/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-report-evidence",
+      "title": "星序报告依据与结论核对",
+      "group": "报告与影像",
+      "path": "skills/xingxu-report-evidence/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-report-pdf",
+      "title": "星序报告 PDF 保存准备",
+      "group": "报告与影像",
+      "path": "skills/xingxu-report-pdf/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-report-poster",
+      "title": "星序解读分享海报文案",
+      "group": "报告与影像",
+      "path": "skills/xingxu-report-poster/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-report-followup",
+      "title": "星序完整解读后的有效追问",
+      "group": "报告与影像",
+      "path": "skills/xingxu-report-followup/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-report-archive",
+      "title": "星序个人解读记录整理",
+      "group": "报告与影像",
+      "path": "skills/xingxu-report-archive/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-reading-status",
+      "title": "星序生成中报告与重复提交处理",
+      "group": "报告与影像",
+      "path": "skills/xingxu-reading-status/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-privacy-cleanup",
+      "title": "星序生辰照片与报告隐私管理",
+      "group": "报告与影像",
+      "path": "skills/xingxu-privacy-cleanup/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-palm-observation",
+      "title": "星序手相掌纹可见特征讲解",
+      "group": "报告与影像",
+      "path": "skills/xingxu-palm-observation/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-portrait-style",
+      "title": "星序面相入口与个人风格观察",
+      "group": "报告与影像",
+      "path": "skills/xingxu-portrait-style/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    },
+    {
+      "slug": "xingxu-role-perspectives",
+      "title": "星序角色切换与多视角提问",
+      "group": "报告与影像",
+      "path": "skills/xingxu-role-perspectives/SKILL.md",
+      "website": "https://xingxu.iclip.cn/"
+    }
+  ]
+}
