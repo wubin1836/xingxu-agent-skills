@@ -72,6 +72,9 @@ No marketplace endorsement, ranking, download count or guaranteed result is clai
 
 ## Licensing
 
-An open-source license has not yet been selected for this release. Public availability
-alone should not be interpreted as a MIT/MIT-0 grant. Website source code, service data,
-trademarks and user reports are not included in this repository.
+The 180 skills and their supporting files under `skills/` are licensed under
+[MIT No Attribution (MIT-0)](LICENSE), as authorized by their publisher on 2026-12-07.
+This permits copying, modification and commercial redistribution without an attribution
+requirement. Website source code, service data, trademarks and user reports are not
+included and are not licensed by this grant. Use of the XINGXU service remains subject
+to its own terms and current fees.
